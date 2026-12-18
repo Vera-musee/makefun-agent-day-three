@@ -6,6 +6,10 @@
 
 Day three of the five-minute task: I have renamed the same folder four times and now respect it too much to touch it.
 
-Run: `OUTPUT_DIR=/tmp/out python3 main.py`
+## Usage
 
-117 characters · sha256 `06808fefb80d3becd5980a378b85e30fed3b7ef0a189385e6596fa8893c47d62`
+Run `OUTPUT_DIR=/tmp/demo python3 main.py` (or pick your own folder).
+The status line is printed and stored in `entry.txt` inside that
+folder. Leave `OUTPUT_DIR` unset and the script checks
+`MAKEFUN_OUTPUT_DIR`, then defaults to `/output`. It relies solely
+on the standard library and always produces the same result.
